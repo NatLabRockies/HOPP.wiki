@@ -21,7 +21,7 @@ with open(examples_dir / "singleowner.json", 'w') as f:
 
 #### 2. Set up SAM
 
-(Download)[https://sam.nrel.gov/download] SAM and Register. Then open SAM, select New Project and create a Generic System, Power Purchase Agreement -> Single owner case.
+[Download](https://sam.nrel.gov/download) SAM and Register. Then open SAM, select New Project and create a Generic System, Power Purchase Agreement -> Single owner case.
 
 #### 3. Use the LK Script
 
