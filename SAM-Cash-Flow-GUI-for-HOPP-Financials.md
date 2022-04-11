@@ -57,7 +57,7 @@ set("heat_rate", 0);
 
 // This assumes the other construction costs are 0
 constr_percent = dat.construction_financing_cost / dat.total_installed_cost;
-set("const_per_percent1", constr_percent * 100
+set("const_per_percent1", constr_percent * 100);
 set("const_per_upfront_rate1", 100);
 set("const_per_months1", 0);
 set("const_per_interest_rate1", 0);
