@@ -13,4 +13,6 @@ On your branch, you can test the docs build locally, and when it is submitted as
 
 3. Install your development version of HOPP: `pip install --editable .`
 
-4. Build locally: `cd docs; make html`. See if there are any errors or warnings, which will cause the ReadTheDocs build to fail the check for the pull request. The documentation will be in `docs/_build/html/index.html`
+4. Install the Read the Docs theme: `pip install sphinx-rtd-theme`
+
+5. Build locally: `cd docs; make html`. See if there are any errors or warnings, which will cause the ReadTheDocs build to fail the check for the pull request. The documentation will be in `docs/_build/html/index.html`
